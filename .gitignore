@@ -1,0 +1,17 @@
+# Python virtual environment & bytecode cache (wajib di-ignore, ~4.7 GB)
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dataset mentah (~582 MB, cukup disiapkan lokal di folder dataset/)
+dataset/
+
+# Bobot model YOLO bawaan (otomatis ter-download ulang oleh Ultralytics saat run)
+yolov8*.pt
+yolo11*.pt
+
+# File kunci sementara Microsoft Office / Word
+~$*
+*.tmp
+
