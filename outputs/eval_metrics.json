@@ -1,0 +1,13 @@
+{
+  "test_images": 288,
+  "total_gt_persons": 597,
+  "clean_detected_gt": 582,
+  "patched_detected_gt": 290,
+  "clean_recall_pct": 97.49,
+  "patched_recall_pct": 48.58,
+  "attack_success_rate_pct": 50.17,
+  "clean_total_pred_boxes": 885,
+  "patched_total_pred_boxes": 730,
+  "clean_mean_conf": 0.8431,
+  "patched_mean_conf": 0.5542
+}

@@ -4,8 +4,12 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Dataset mentah (~582 MB, cukup disiapkan lokal di folder dataset/)
+# Dataset mentah (~582 MB, cukup disiapkan lokal di folder dataset/ atau archive-3/)
 dataset/
+archive-3/
+
+# macOS Finder metadata
+.DS_Store
 
 # Bobot model YOLO bawaan (otomatis ter-download ulang oleh Ultralytics saat run)
 yolov8*.pt
